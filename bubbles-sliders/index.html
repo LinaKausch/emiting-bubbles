@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bubbly</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="controls" aria-label="Bubble controls">
+        <div class="group">
+            <h4>Size & Pulse</h4>
+            <label class="control"><span>Size</span><input id="bubble-size" type="range" min="0.4" max="2.2" step="0.01"
+                    value="1"></label>
+            <label class="control"><span>Pulse speed</span><input id="bubble-pulse-speed" type="range" min="0.2" max="3"
+                    step="0.01" value="1"></label>
+            <label class="control"><span>Pulse amount</span><input id="bubble-pulse-amount" type="range" min="0" max="2"
+                    step="0.01" value="1"></label>
+        </div>
+
+        <div class="group">
+            <h4>Spawn</h4>
+            <label class="control"><span>Transparency</span><input id="bubble-alpha" type="range" min="0" max="1"
+                    step="0.01" value="0.9"></label>
+            <label class="control"><span>Spawn rate (per second)</span><input id="bubble-spawn-rate" type="range"
+                    min="0" max="60" step="1" value="30"></label>
+            <label class="control"><span>Lifetime (s)</span><input id="bubble-lifetime" type="range" min="0.5" max="30"
+                    step="0.1" value="6"></label>
+        </div>
+
+        <div class="group">
+            <h4>Stroke</h4>
+            <label class="control control-inline"><span>Stroke</span><input id="bubble-stroke-enabled"
+                    type="checkbox"></label>
+            <label class="control"><span>Stroke size</span><input id="bubble-stroke-size" type="range" min="0" max="14"
+                    step="0.1" value="0.5"></label>
+            <label class="control"><span>Stroke opacity</span><input id="bubble-stroke-alpha" type="range" min="0"
+                    max="1" step="0.01" value="1"></label>
+            <label class="control"><span>Stroke color</span><select id="bubble-stroke-color">
+                    <option value="black" selected>Black</option>
+                    <option value="bubble">Bubble color</option>
+                    <option value="white">White</option>
+                </select></label>
+        </div>
+
+        <div class="group">
+            <h4>Motion & Shape</h4>
+            <label class="control"><span>Drift amount</span><input id="bubble-drift-amount" type="range" min="0"
+                    max="20" step="0.1" value="0.5"></label>
+            <label class="control"><span>Drift speed</span><input id="bubble-drift-speed" type="range" min="0" max="0.2"
+                    step="0.001" value="0.01"></label>
+            <label class="control"><span>Roundness</span><input id="bubble-roundness" type="range" min="0" max="1"
+                    step="0.01" value="1"></label>
+            <label class="control"><span>Glow</span><input id="bubble-glow" type="range" min="0" max="40" step="0.5"
+                    value="0"></label>
+            <label class="control"><span>Shape spin</span><input id="bubble-spin" type="range" min="-0.2" max="0.2"
+                    step="0.001" value="0"></label>
+        </div>
+
+        <div class="group">
+            <h4>Color</h4>
+            <label class="control"><span>Color mode</span>
+                <select id="bubble-palette-mode">
+                    <option value="noise" selected>Noise</option>
+                    <option value="palette">Palette</option>
+                </select>
+            </label>
+            <label class="control"><span>Palette</span>
+                <select id="bubble-palette-select">
+                    <option value="default" selected>Default</option>
+                    <option value="pastel">Pastel</option>
+                    <option value="warm">Warm</option>
+                    <option value="cool">Cool</option>
+                    <option value="mono">Monochrome</option>
+                </select>
+            </label>
+            <label class="control"><span>Color shift speed</span><input id="bubble-color-speed" type="range" min="0"
+                    max="3" step="0.01" value="1"></label>
+        </div>
+    </div>
+    <canvas id="bubbly-canvas"></canvas>
+    <!-- <script type="module" src="script-1.js"></script> -->
+    <script type="module" src="script.js"></script>
+</body>
+
+</html>
